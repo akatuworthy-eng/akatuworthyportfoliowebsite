@@ -1,47 +1,52 @@
-# akatuworthy — AI Engineer & Builder
+# Akatu Worthy — Portfolio
 
-A responsive, multi-page software portfolio built around the work on [github.com/akatuworthy-eng](https://github.com/akatuworthy-eng). It uses page transitions, a Three.js home hero, a keyboard-operable project reel, a searchable and filterable project archive, custom interface illustrations for all eight projects, and data-driven case-study routes with scroll-linked project workflows.
+A responsive personal portfolio for a software developer and AI engineering trainee. The site documents projects, learning progress, technical experiments and verified public development activity.
 
-## Pages
+## Preview and deployment
 
-- index.html — cinematic intro, interactive project reel, featured projects, capabilities, contact
-- about.html — approach, principles, skills, and an animated visual chapter
-- work.html — filterable archive of selected projects
-- project.html?project=slug — unique case-study content rendered by a reusable template
-- contact.html — email and social contact links
+- Production domain: https://akatutech.vercel.app
+- Source repository: https://github.com/akatuworthy-eng/akatuworthyportfoliowebsite
+- Rebuild branch: `rebuild/warm-editorial-portfolio`
 
-The visual direction is a cohesive cyberpunk interface: midnight surfaces, cyan and magenta signal colors, technical grid details, and a recolored Three.js scene. The visual system is applied consistently across the home, about, project archive, contact, and case-study routes. Navigation uses a full-screen keyboard-accessible menu and animated curtain transitions. Reduced-motion preferences simplify the animation sequences. The project reel is manually browsed and never autoplays.
+The rebuild branch is intended for preview and review. Merge it into the production branch only after the production-readiness checklist has been completed.
 
-## Run locally
+## Features
 
-No install or build step is needed. Three.js, Lenis, GSAP, and ScrollTrigger are vendored in vendor/.
+- Responsive portfolio and recruiter overview.
+- Project archive, project detail dialogs and case-study content.
+- General, AI Engineering and Software Engineering CV pages.
+- Browser-only prompt workbench, curated portfolio Q&A/retrieval examples, agent workflow visualiser, prompt structure comparison and manually entered evaluation comparisons.
+- GitHub public activity, repository commits and latest Actions workflow status.
+- Engineering journal, API design reference, changelog and contact email handoff.
+- Light/dark theme, keyboard navigation, reduced-motion support and SEO metadata.
 
-    python3 -m http.server 8000
+## Accuracy boundaries
+
+- Portfolio Q&A and retrieval examples use a small static knowledge set; they are not hosted LLM or production RAG services.
+- Agent flows and the API endpoint example are illustrative; they do not call external tools or a live API.
+- Model/evaluation comparisons calculate values entered by the visitor; they do not validate the source experiment.
+- GitHub data is retrieved from the public API and can be affected by availability or rate limits.
+- Contact form prepares a mailto message; it does not submit to or store data on a server.
+- Project statuses and skill labels describe learning/project context and should not be interpreted as employment claims or verified production uptime.
+
+## Local development
+
+No build step is required. From the repository root:
+
+```bash
+python3 -m http.server 8000
+```
 
 Open http://localhost:8000.
 
-## Update content
+## Quality checks
 
-Edit portfolio-data.js to update the profile, page copy, services, links, and project records. Each project's slug determines its URL, for example project.html?project=smartreply. Replace the associated SVG in assets/projects/ to change a project's visual; the current illustrations are interface concepts, not product screenshots. Project descriptions are based on the GitHub profile README and public repository READMEs.
+The GitHub Actions workflow runs a lightweight static-site smoke check on pushes and pull requests. It checks HTML parsing, duplicate IDs, and references to local assets. This is not a full browser, accessibility, security, or functional test suite.
 
-## Source layout
+See:
+- [Production readiness checklist](PRODUCTION_READINESS.md)
+- [Changelog](CHANGELOG.md)
 
-    .
-    ├── index.html
-    ├── about.html
-    ├── work.html
-    ├── contact.html
-    ├── project.html
-    ├── portfolio-data.js
-    ├── script.js
-    ├── styles.css
-    ├── pages.css
-    ├── reference.css
-    ├── cyberpunk.css
-    ├── three-scene.js
-    ├── assets/projects/
-    └── vendor/
-        ├── three.min.js
-        ├── lenis.min.js
-        ├── gsap.min.js
-        └── ScrollTrigger.min.js
+## Privacy and security
+
+The static site does not process contact form submissions on a server. Do not add private API keys to browser JavaScript or commit secrets. Any future live AI feature must call a secured backend with server-side credentials, rate limits, input limits, logging safeguards and a documented privacy policy.
