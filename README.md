@@ -1,47 +1,25 @@
-# akatuworthy — AI Engineer & Builder
+# Akatu Worthy — Portfolio
 
-A responsive, multi-page software portfolio built around the work on [github.com/akatuworthy-eng](https://github.com/akatuworthy-eng). It uses page transitions, a Three.js home hero, a keyboard-operable project reel, a searchable and filterable project archive, custom interface illustrations for all eight projects, and data-driven case-study routes with scroll-linked project workflows.
+A from-scratch, responsive portfolio website built with semantic HTML, CSS and lightweight JavaScript.
 
-## Pages
-
-- index.html — cinematic intro, interactive project reel, featured projects, capabilities, contact
-- about.html — approach, principles, skills, and an animated visual chapter
-- work.html — filterable archive of selected projects
-- project.html?project=slug — unique case-study content rendered by a reusable template
-- contact.html — email and social contact links
-
-The visual direction is a cohesive cyberpunk interface: midnight surfaces, cyan and magenta signal colors, technical grid details, and a recolored Three.js scene. The visual system is applied consistently across the home, about, project archive, contact, and case-study routes. Navigation uses a full-screen keyboard-accessible menu and animated curtain transitions. Reduced-motion preferences simplify the animation sequences. The project reel is manually browsed and never autoplays.
+## Design direction
+- Warm ivory and charcoal foundation
+- Muted slate surfaces with a restrained terracotta/amber accent
+- Playfair Display, DM Sans and DM Mono typography
+- Editorial layout, photographic project placeholders and subtle motion
+- Responsive navigation and reduced-motion support
 
 ## Run locally
+Because this is a static site, run a local server from the repository root:
 
-No install or build step is needed. Three.js, Lenis, GSAP, and ScrollTrigger are vendored in vendor/.
+```bash
+python3 -m http.server 8000
+```
 
-    python3 -m http.server 8000
+Then open http://localhost:8000.
 
-Open http://localhost:8000.
+## Personal portrait
+The hero currently contains an intentional portrait placeholder. Replace it with the owner's approved photograph once the original image file is supplied. Do not substitute a generated face or stock portrait.
 
-## Update content
-
-Edit portfolio-data.js to update the profile, page copy, services, links, and project records. Each project's slug determines its URL, for example project.html?project=smartreply. Replace the associated SVG in assets/projects/ to change a project's visual; the current illustrations are interface concepts, not product screenshots. Project descriptions are based on the GitHub profile README and public repository READMEs.
-
-## Source layout
-
-    .
-    ├── index.html
-    ├── about.html
-    ├── work.html
-    ├── contact.html
-    ├── project.html
-    ├── portfolio-data.js
-    ├── script.js
-    ├── styles.css
-    ├── pages.css
-    ├── reference.css
-    ├── cyberpunk.css
-    ├── three-scene.js
-    ├── assets/projects/
-    └── vendor/
-        ├── three.min.js
-        ├── lenis.min.js
-        ├── gsap.min.js
-        └── ScrollTrigger.min.js
+## Project imagery
+The project images are temporary stock-photo placeholders. Replace them with authentic project screenshots or artwork before the final public launch.
