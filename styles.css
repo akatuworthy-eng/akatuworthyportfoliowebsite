@@ -388,3 +388,16 @@ body[data-theme=light] .command-dialog input{color:#101312}
 body[data-theme=light] .filters button,body[data-theme=light] .skill-filters button{color:#59645d}
 body[data-theme=light] .filters button.active,body[data-theme=light] .skill-filters button.active{background:#101312;color:#c6f500;border-color:#101312}
 body[data-theme=light] .contact-form label,body[data-theme=light] .contact-form small{color:#29231f}
+
+
+/* Keep explicit dark-mode component states aligned with Electric Studio tokens */
+body[data-theme=dark] .button.dark{background:var(--accent);color:#101312}
+body[data-theme=dark] .filters button.active,body[data-theme=dark] .skill-filters button.active{background:var(--accent);border-color:var(--accent);color:#101312}
+body[data-theme=dark] .portrait figcaption{background:var(--accent);color:#101312}
+body[data-theme=dark] .contact{background:var(--orange);color:#101312}
+body[data-theme=dark] .contact h2 em{color:#f5f5ef}
+body[data-theme=dark] .contact>div>p,body[data-theme=dark] footer{color:#29231f}
+body[data-theme=dark] footer a{color:#101312}
+body[data-theme=dark] .contact-form label,body[data-theme=dark] .contact-form small{color:#29231f}
+body[data-theme=dark] .contact-form input,body[data-theme=dark] .contact-form textarea{background:#fff7f2;color:#171d1a;border-color:#d94e2a}
+body[data-theme=dark] .lab-card,body[data-theme=dark] .platform-card,body[data-theme=dark] .api-doc-card,body[data-theme=dark] .command-card{background:#101613}
