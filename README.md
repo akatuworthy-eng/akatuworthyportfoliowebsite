@@ -6,7 +6,8 @@ A responsive personal portfolio for a software developer and AI engineering trai
 
 - Production domain: https://akatutech.vercel.app
 - Source repository: https://github.com/akatuworthy-eng/akatuworthyportfoliowebsite
-- Rebuild branch: `rebuild/warm-editorial-portfolio`
+- Production branch: `main`
+- Recent production updates are merged into `main`; feature branches are for review and should not be treated as the live production source.
 
 The rebuild branch is intended for preview and review. Merge it into the production branch only after the production-readiness checklist has been completed.
 
