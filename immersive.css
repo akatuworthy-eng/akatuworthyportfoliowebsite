@@ -207,3 +207,5 @@ body{letter-spacing:-.018em}
 .portrait-photo-wrap:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(17,21,18,.62));pointer-events:none}
 .portrait-photo-wrap .portrait-side-label{z-index:2;color:#f2eee5}
 @media(max-width:640px){.portrait-photo{object-position:center 24%}}
+
+.portrait-photo-wrap .portrait-face,.portrait-photo-wrap .portrait-orbit,.portrait-photo-wrap .portrait-glow,.portrait-photo-wrap .portrait-scan,.portrait-photo-wrap .portrait-glitch{display:none!important}
