@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akatutech.vercel.app/sitemap.xml
